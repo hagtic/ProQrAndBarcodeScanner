@@ -7,6 +7,7 @@ buildscript {
         mavenCentral()
         maven { url "https://jitpack.io" }
         jcenter()
+        maven { url 'https://maven.scijava.org/content/repositories/public/' }
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:7.0.2'

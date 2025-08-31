@@ -12,9 +12,9 @@ android {
     defaultConfig {
         applicationId "com.hgapp.qrbar"
         minSdkVersion 21
-        targetSdkVersion 34
-        versionCode 4
-        versionName "2.0"
+        targetSdkVersion 35
+        versionCode 5
+        versionName "2.0.253008"
         multiDexEnabled true
         vectorDrawables.useSupportLibrary  true
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -72,11 +72,11 @@ dependencies {
     implementation "android.arch.paging:rxjava2:$pagingVersion"
 
     // Barcode Scanner
-    implementation 'com.budiyev.android:code-scanner:2.1.0'
+    implementation 'com.github.yuriy-budiyev:code-scanner:2.3.2'
 
     // Barcode Image Generator
     //noinspection GradleDependency
-    implementation 'com.journeyapps:zxing-android-embedded:3.4.0'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
 
     // VCard Parser
     implementation 'com.googlecode.ez-vcard:ez-vcard:0.11.0'
@@ -92,9 +92,10 @@ dependencies {
     implementation "com.jakewharton.rxbinding2:rxbinding-appcompat-v7-kotlin:2.2.0"
 
     // Image Crop Library
-    implementation 'com.isseiaoki:simplecropview:1.1.8'
+    implementation 'com.github.igreenwood:SimpleCropView:v1.1.6'
 
     // Date time picker
-    implementation 'com.github.florent37:singledateandtimepicker:2.2.6'
+    implementation 'com.github.florent37:singledateandtimepicker:2.2.7'
+
 
 }
